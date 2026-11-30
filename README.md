@@ -11,38 +11,54 @@
 ▣ Project Structure
 
 ```text
-```text
-PRANK/
-├── .github/
-│   └── workflows/
-├── assets/
-│   └── banner.png
-├── .gitignore
-├── index.html
-├── LICENSE
-├── README.md
-├── script.js
-└── style.css
-```
+*No explicit structure section.*
 ```
 
 ❖ Key Features
 
-- Viewport glitch effects and CSS keyframe camera vibration animations.
-- Real-time procedural audio synthesis built with the Web Audio API (no external audio files required).
-- Lightweight, zero-dependency static architecture that runs entirely client-side.
+*List features here.*
 
 ➵ Quick Start
 
-```bash
+*Fast start instructions.*
 
 ⬢ Technologies Used
 
-- **Markup & Styling:** HTML5, CSS3 Keyframe Animations
-- **Logic & Audio:** JavaScript (ES6), Web Audio API
-- **Runtime:** Any modern web browser
+*List tech.*
 
 ➴ System Architecture
+
+```mermaid
+graph TD
+    subgraph TriggerLayer ["Interaction Layer"]
+        UserAction["User Click\n/<br/>Key\nInteraction\n"] --> EventTrigger["Prank\nState<br/>Acti\nvator"]
+    end
+
+    subgraph VisualEngine ["CSS3 Animation FX"]
+        EventTrigger --> GlitchClass["Inject\nJitter\n&<br/>Glitch\nCSS"]
+        GlitchClass --> TransformMatrix["Viewport\nTransform<b\nr/>Shifts"]
+        GlitchClass --> ColorInvert["High-Frequency<br/>Co\n\nlor Inversion"]
+    end
+
+    subgraph AudioEngine ["Web Audio Synthesis"]
+        EventTrigger --> AudioCtx["AudioContext<br/>Init\n\nialization"]
+        AudioCtx --> Osc["Oscillator\nWave<br/>\nGenerator"]
+        AudioCtx --> Noise["Procedural\nNoise<br/\n>Buffer"]
+        Osc & Noise --> GainNode["Gain\nDynamic<br/>Mod\nulator"]
+        GainNode --> Speaker["Audio\nOutput<br/>Des\ntination\n"]
+    end
+```
+
+```mermaid
+flowchart LR
+    Start["Open\nindex.html<br/>\nin\nBrowser"] --> Load["Load DOM,\nCSS\n&<br/>script.js"]
+    Load --> Wait["Wait\nfor\nUser<br/>Interact\nion"]
+    Wait --> Trigger["User\nClicks\nor<br/>Presses\nKey"]
+    Trigger --> Visual["Apply\nGlitch\n&<br/>Jitter\n\nKeyframes"]
+    Trigger --> Audio["Start\nWeb\nAudio<br/>Oscilla\ntor\n& Noise"]
+    Visual --> Loop["Continuous\nFX<br/>Un\ntil Page\nClose"]
+    Audio --> Loop
+```
 
 ```mermaid
 graph TD
@@ -82,7 +98,7 @@ flowchart LR
 
 ▲ Installation
 
-```bash
+*Installation steps.*
 
 ※ Developer
 
