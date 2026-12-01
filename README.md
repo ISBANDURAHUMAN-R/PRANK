@@ -1,57 +1,85 @@
-<p align="center">
-  <img src="assets/banner.png" alt="PRANK Banner" width="100%">
-</p>
-
 # ◈ Project Prank
 
-[![CI](https://github.com/ISBANDURAHUMAN-R/PRANK/actions/workflows/ci.yml/badge.svg)](https://github.com/ISBANDURAHUMAN-R/PRANK/actions/workflows/ci.yml)
+<p align="center">   \<img src="assets/banner.png" alt="PRANK Banner" width="100%"> </p>
 
-## ◆ About the Project
-Project Prank is a client-side interactive web animation and audio experiment. It combines rapid CSS keyframe glitch transformations, viewport jitter animations, and procedural sound synthesis to deliver a lighthearted visual prank experience directly inside the browser.
+<p align="center">   An interactive browser-based prank experience powered by visual glitch effects and procedural audio. </p>
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript ES6">
+  <img src="https://img.shields.io/badge/Web_Audio_API-FF6F00?style=for-the-badge&logo=webaudio&logoColor=white" alt="Web Audio API">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Zero-Dependencies-2EA44F?style=for-the-badge" alt="Zero Dependencies">
+  <img src="https://img.shields.io/badge/Client--Side-Application-6C63FF?style=for-the-badge" alt="Client Side">
+  <img src="https://img.shields.io/badge/Platform-Web-4285F4?style=for-the-badge" alt="Web Platform">
+</p>
+
+---
+
+## ✴︎ About
+
+Project Prank is a client-side interactive web animation and audio experiment. It combines rapid CSS keyframe glitch transformations, viewport jitter animations, and procedural sound synthesis to create a lighthearted visual prank experience directly inside the browser.
 
 ## ❖ Key Features
-- Viewport glitch shaders and CSS keyframe camera vibration effects.
-- Real-time procedural audio synthesis built with the Web Audio API without external audio files.
-- Single-file zero-dependency architecture that runs entirely client-side.
 
-## ◆ System Architecture
+- Viewport glitch effects and CSS keyframe camera vibration.
+- Real-time procedural audio synthesis using the Web Audio API.
+- No external audio files required.
+- Single-file, zero-dependency architecture.
+- Runs entirely on the client side.
+
+## ➴ System Architecture
+
 ```mermaid
-graph TD
-    subgraph TriggerLayer ["&nbsp; Interaction &amp; Event Listener &nbsp;"]
-        UserAction["&nbsp; User Click / &nbsp;<br/>&nbsp; Key Interaction &nbsp;"] --> EventTrigger["&nbsp; Prank State &nbsp;<br/>&nbsp; Activator &nbsp;"]
-    end
+flowchart TD
+    A["User Interaction"] --> B["Event Listener"]
+    B --> C["Prank State Activator"]
 
-    subgraph VisualEngine ["&nbsp; CSS3 Keyframe &amp; Animation FX &nbsp;"]
-        EventTrigger --> GlitchClass["&nbsp; Inject Jitter &amp; &nbsp;<br/>&nbsp; Glitch CSS &nbsp;"]
-        GlitchClass --> TransformMatrix["&nbsp; Viewport Transform &nbsp;<br/>&nbsp; Shifts &nbsp;"]
-        GlitchClass --> ColorInvert["&nbsp; High-Frequency &nbsp;<br/>&nbsp; Color Inversion &nbsp;"]
-    end
+    C --> D["Visual Effects Engine"]
+    D --> E["CSS Glitch Animation"]
+    D --> F["Viewport Jitter"]
+    D --> G["Color Inversion"]
 
-    subgraph AudioEngine ["&nbsp; Web Audio API Synthesis &nbsp;"]
-        EventTrigger --> AudioCtx["&nbsp; AudioContext &nbsp;<br/>&nbsp; Initialization &nbsp;"]
-        AudioCtx --> Osc["&nbsp; Oscillator Wave &nbsp;<br/>&nbsp; Generator &nbsp;"]
-        AudioCtx --> Noise["&nbsp; Procedural Noise &nbsp;<br/>&nbsp; Buffer &nbsp;"]
-        Osc & Noise --> GainNode["&nbsp; Gain Dynamic &nbsp;<br/>&nbsp; Modulator &nbsp;"]
-        GainNode --> Speaker["&nbsp; Audio Output &nbsp;<br/>&nbsp; Destination &nbsp;"]
-    end
+    C --> H["Web Audio API"]
+    H --> I["AudioContext"]
+    I --> J["Oscillator Generator"]
+    I --> K["Procedural Noise Buffer"]
+    J --> L["Gain Modulator"]
+    K --> L
+    L --> M["Audio Output"]
 ```
 
 ## ⬢ Technologies Used
+
 - HTML5
 - CSS3 Keyframe Animations
-- JavaScript (ES6)
+- JavaScript ES6
 - Web Audio API
 
-## § Requirements
-- Modern web browser
+## ⟡ Requirements
 
-## ▲ Installation & Execution
+- Modern web browser with JavaScript and Web Audio API support.
+
+## ▲ Installation
+
 ```bash
-# Open index.html directly or serve locally
+git clone https://github.com/ISBANDURAHUMAN-R/PRANK.git
+cd PRANK
 python -m http.server 8000
 ```
-Open `http://localhost:8000` in your web browser.
+
+Open `http://localhost:8000` in your browser.
+
+Alternatively, open `index.html` directly.
 
 ## ※ Developer
-Developer: ISBANDU RAHUMAN R  
-GitHub: https://github.com/ISBANDURAHUMAN-R
+
+**Created, Developed & Owned by Isbandu Rahuman R**
+
+GitHub: [ISBANDURAHUMAN-R](https://github.com/ISBANDURAHUMAN-R)
+
+An interactive browser-based experiment combining glitch animations and procedural audio.
